@@ -1,0 +1,141 @@
+.loader { 
+    color: #337ab7; 
+    margin-bottom: 10px; 
+    font-weight: bold; 
+}
+
+.input-row { 
+    display: flex; 
+    gap: 10px; 
+    margin-bottom: 20px; 
+}
+
+input[type="text"] { 
+    flex: 1; 
+    padding: 10px; 
+    border: 1px solid #ccc; 
+    border-radius: 4px; 
+}
+
+.add-btn { 
+    background: #337ab7; 
+    color: white; 
+    border: none; 
+    padding: 10px 20px; 
+    border-radius: 4px; 
+    cursor: pointer; 
+}
+
+.list { 
+    border: 1px solid #ddd; 
+    border-radius: 4px; 
+}
+
+.item { 
+    display: flex; 
+    justify-content: space-between; 
+    padding: 15px; 
+    border-bottom: 1px solid #ddd; 
+    align-items: center; 
+}
+
+.item:last-child { 
+    border-bottom: none; 
+}
+
+.item-content { 
+    display: flex; 
+    gap: 15px; 
+    align-items: center; 
+}
+
+.task-text { 
+    cursor: pointer; 
+}
+
+.done-text { 
+    text-decoration: line-through; 
+    color: #888; 
+}
+
+.del-btn { 
+    background: none; 
+    border: none; 
+    color: #d9534f; 
+    cursor: pointer; 
+    font-size: 18px; 
+}
+
+button:disabled { 
+    opacity: 0.5; 
+}
+
+.completed-text {
+    text-decoration: line-through;
+}
+
+.confirm-container {
+    text-align: center;
+    padding: 10px;
+}
+
+.warning-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #f0a500;
+    color: #f0a500;
+    font-size: 48px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #333;
+    margin: 0 0 10px;
+}
+
+.confirm-text {
+    font-size: 14px;
+    color: #999;
+    margin: 0 0 30px;
+}
+
+.confirm-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.btn-cancel {
+    padding: 12px 24px;
+    border-radius: 6px;
+    border: none;
+    background: #b0b0b0;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-cancel:hover {
+    background: #999;
+}
+
+.btn-confirm {
+    padding: 12px 24px;
+    border-radius: 6px;
+    border: none;
+    background: #3085d6;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-confirm:hover {
+    background: #2070c0;
+}

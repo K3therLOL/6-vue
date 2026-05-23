@@ -1,0 +1,75 @@
+.loader { 
+    color: #337ab7; 
+    margin-bottom: 10px; 
+    font-weight: bold; 
+}
+
+.input-row { 
+    display: flex; 
+    gap: 10px; 
+    margin-bottom: 20px; 
+}
+
+input[type="text"] { 
+    flex: 1; 
+    padding: 10px; 
+    border: 1px solid #ccc; 
+    border-radius: 4px; 
+}
+
+.add-btn { 
+    background: #337ab7; 
+    color: white; 
+    border: none; 
+    padding: 10px 20px; 
+    border-radius: 4px; 
+    cursor: pointer; 
+}
+
+.list { 
+    border: 1px solid #ddd; 
+    border-radius: 4px; 
+}
+
+.item { 
+    display: flex; 
+    justify-content: space-between; 
+    padding: 15px; 
+    border-bottom: 1px solid #ddd; 
+    align-items: center; 
+}
+
+.item:last-child { 
+    border-bottom: none; 
+}
+
+.item-content { 
+    display: flex; 
+    gap: 15px; 
+    align-items: center; 
+}
+
+.task-text { 
+    cursor: pointer; 
+}
+
+.done-text { 
+    text-decoration: line-through; 
+    color: #888; 
+}
+
+.del-btn { 
+    background: none; 
+    border: none; 
+    color: #d9534f; 
+    cursor: pointer; 
+    font-size: 18px; 
+}
+
+button:disabled { 
+    opacity: 0.5; 
+}
+
+.completed-text {
+    text-decoration: line-through;
+}
